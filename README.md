@@ -10,10 +10,10 @@ A small web browser for Windows, written in Rust: native Win32 interface, pages 
 
 | | Rusteria | Chrome 159 |
 |---|---|---|
-| Idle, empty tab | 1.6 MB | about 120 MB |
-| 3 tabs (Wikipedia, rust-lang.org, GitHub) | 4–20 MB | about 250 MB |
+| Idle, new tab page | 1.6 MB | 160–240 MB |
+| 3 tabs (Wikipedia, rust-lang.org, GitHub) | 4–20 MB | 235–370 MB |
 
-Measured on one Windows 11 PC with fresh profiles, 15 to 55 seconds after start (Chrome: settled values). Figures are the private working set of all processes together, the RAM actually in use. Rusteria gets there by suspending background tabs and continuously handing unused memory back to Windows; the memory reserved in total is higher (about 350 MB with 3 tabs, Chrome about 410 MB).
+Measured on one Windows 11 PC with fresh profiles, within the first minute after start, Chrome without extensions. Figures are the private working set of all processes together, the RAM actually in use. Rusteria gets there by suspending background tabs and continuously handing unused memory back to Windows; the memory reserved in total is higher (about 350–370 MB with 3 tabs, Chrome about 390–640 MB).
 
 ## Run
 
